@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Video Soundscape",
+  "description": "Upload a video to analyze its content and generate a corresponding creative audio commentary and soundscape description using Gemini's multimodal capabilities.",
+  "requestFramePermissions": []
+}
